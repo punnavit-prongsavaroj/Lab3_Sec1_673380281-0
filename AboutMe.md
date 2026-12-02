@@ -1,1 +1,1 @@
-I am responsible for: <ส่วนที่รับผิดชอบ เช่น Fizz>
+I am responsible for: หาร3 และ 5 ลงตัว
